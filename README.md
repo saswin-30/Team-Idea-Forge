@@ -29,6 +29,7 @@ Team Members
 
 - Member 1: [Aswin] — [saswin-30]
 - Member 2: [Shree Nisha] — [ShreeNishaP]
+- Member 3: [Sarah] — [sarahsekar]
 
 Project Status
 
